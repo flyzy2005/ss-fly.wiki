@@ -1,6 +1,6 @@
 本文从零开始，手把手教你搭建自己的shadowsocks/shadowsocksR代理服务器实现科学上网。可用翻墙方法，一键脚本，小白可以搭建。内容包括VPS购买，连接VPS，一键搭建shadowsocks/shadowsocksR，开启bbr加速，客户端配置shaodowsocks。
 
-录了个**视频教程**，不想看文字的可以看视频，或者结合起来一起看：[搭建ss视频教程](https://www.flyzy2005.com/fan-qiang/shadowsocks/install-shadowsocks-in-one-command/#vultrss)。
+录了个**视频教程**，不想看文字的可以看视频，或者结合起来一起看：[搭建ss视频教程](https://www.flyzy2005.com/fan-qiang/shadowsocks/install-shadowsocks-in-one-command/#vultrss)。（需科学上网，访问方式参考：[flyzy小站最新镜像网站地址与访问方式](https://flyzyblog.com/way-to-flyzy2005/)）
 
 ## 购买VPS
 VPS（Virtual private server，虚拟专用服务器），个人用来搭建一些博客，跑跑脚本足够了。今天的教程就用VPS来搭建属于自己的shaodowsocks，一个人独占一条线路。
@@ -47,7 +47,7 @@ Vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 ![](https://diycode.b0.upaiyun.com/photo/2018/bae5c82fd155b77abfc2e6ed756c4dd6.png)
 
-其他都直接默认即可~最后点击右下角的**Deploy Now**开始新建~
+其他都直接默认即可，最后点击右下角的**Deploy Now**开始新建。
 
 ### 获取VPS登录信息
 选择Deploy后，过个几分钟，就可以看到自己的服务器信息了，具体位置在**Servers**->**Instances**，点击选择你新建的实例：
