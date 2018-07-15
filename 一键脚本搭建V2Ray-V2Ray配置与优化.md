@@ -25,7 +25,7 @@ VPS（Virtual private server，虚拟专用服务器），个人用来搭建一�
 **Vultr**是美国的一个VPS服务商，全球有15个数据中心，可以一键部署服务器。采用**小时计费策略**，可以在任何时间新建或者摧毁VPS。价格低廉，最便宜的只要2.5一个月，**支持支付宝**。最主要的是IP被墙了，**换一个IP也只要1美分**。
 
 ### 新用户注册
-优惠注册链接：[www.vultr.com](https://www.flyzy2005.com/goto/vultr)
+优惠注册链接：[www.vultr.com](https://www.vultr.com/?ref=7164730)
 
 ![](https://diycode.b0.upaiyun.com/photo/2018/28bfb75d6399049cece26737ff18c820.png)
 
