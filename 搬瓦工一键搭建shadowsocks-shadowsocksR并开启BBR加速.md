@@ -51,6 +51,8 @@ ss-fly/ss-fly.sh -i flyzy2005.com 1024
 
 其中flyzy2005.com换成你要设置的**shadowsocks的密码**即可（这个flyzy2005.com就是你ss的密码了，是需要填在客户端的密码那一栏的），**密码随便设置**，最好只包含字母+数字，一些特殊字符可能会导致冲突。而第二个参数1024是端口号，也可以不加，不加默认是1024~（**举个例子**，脚本命令可以是ss-fly/ss-fly.sh -i qwerasd，也可以是ss-fly/ss-fly.sh -i qwerasd 8585，后者指定了服务器端口为8585，前者则是默认的端口号1024，两个命令设置的ss密码都是qwerasd）：
 
+![搬瓦工安装ss](https://github.com/flyzy2005/oss/blob/master/imgs/ss-ssr-one-command/shadowsocks-install.png)
+
 界面如下就表示一键搭建ss成功了：
 
 ![搬瓦工搭建shadowsocks成功](https://github.com/flyzy2005/oss/blob/master/imgs/ss-ssr-one-command/ss-fly-success-new.png)
