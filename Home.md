@@ -1,7 +1,7 @@
 ## **本脚本试用环境**
 试用系统：CentOS 6+；Debian 7+；Ubuntu 12+
 
-已测试环境：[Vultr](https://www.vultryhw.com/recommend/)、[搬瓦工](https://www.bwgyhw.com/recommend/)的所有机型
+已测试环境：[Vultr](https://tianzhuan.win/vultr)、[搬瓦工](https://tianzhuan.win/bwg)的所有机型
 
 ## **关于本脚本**
 - 一键搭建ss/ssr服务器
