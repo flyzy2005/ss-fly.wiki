@@ -7,9 +7,9 @@
 
 搬瓦工最大力度优惠码&年付$18.79：[搬瓦工购买与优惠码使用](https://www.bwgyhw.com/bandwagonhost-deploy-new/)。
 
-电信/联通用户优化线路CN2 GT：[搬瓦工洛杉矶CN2线路测评](https://www.flyzy2005.win/vps/bandwagon-cn2/)。
+电信/联通用户优化线路CN2 GT：[搬瓦工洛杉矶CN2线路测评](https://www.bwgyhw.com/bandwagonhost-cn2-evaluate/)。
 
-电信/联通用户最高优化线路CN2 GTA：[搬瓦工洛杉矶CN2 GIA线路测评](https://www.flyzy2005.win/vps/bandwagonhost-cn2-gia/)。
+电信/联通用户最高优化线路CN2 GTA：[搬瓦工洛杉矶CN2 GIA线路测评](https://www.bwgyhw.com/bandwagonhost-cn2-gia-evaluate/)。
 
 
 
