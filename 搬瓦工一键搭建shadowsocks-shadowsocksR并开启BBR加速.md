@@ -3,18 +3,29 @@
 文章底部有**一键搭建ss/ssr视频教程地址**。
 
 ## 搬瓦工VPS购买
-第一步依然是购买VPS。搬瓦工VPS的种类只推荐三种，最低价的年付$18.79的KVM架构VPS，搬瓦工电信CN2优化线路和搬瓦工电信CN2 GIA线路，价格依次升高，线路质量也是依次升高（**电信用户**强烈建议后面两种）。
+如果你已经购买了搬瓦工vps，那么直接跳到下一步，如果还没有，则先购买搬瓦工。
 
-搬瓦工最大力度优惠码&年付$18.79：[搬瓦工购买与优惠码使用](https://www.bwgyhw.com/bandwagonhost-deploy-new/)。
+下图便是VPS购买页面（本文以性价比比较高的29.99美元/年的CN2方案为例，直达链接：[搬瓦工年付29.99美金CN2方案](https://yhgo.wang/bwg/56)），其中付款方式选择年付比较实惠，之后点击底部的**Add to Cart**加入购物车：
 
-电信/联通用户优化线路CN2 GT：[搬瓦工洛杉矶CN2线路测评](https://www.bwgyhw.com/bandwagonhost-cn2-evaluate/)。
+![搬瓦工购买](https://github.com/flyzy2005/oss/blob/master/imgs/bwg-ss-ssr-server/bandwagonhost-bus-vps.png)
 
-电信/联通用户最高优化线路CN2 GTA：[搬瓦工洛杉矶CN2 GIA线路测评](https://www.bwgyhw.com/bandwagonhost-cn2-gia-evaluate/)。
+加入购物车后，记得使用6.25%的优惠码**BWH26FXH3HIQ**（如果失效请查看最新可用优惠码更新页面：[最新可用搬瓦工/BandwagonHost优惠码/优惠券/优惠活动](https://www.bwgyhw.cn/bandwagonhost-lastest-promo/)），之后点击**Validate Code**：
 
+![搬瓦工使用优惠码](https://github.com/flyzy2005/oss/blob/master/imgs/bwg-ss-ssr-server/bandwagonhost-validate-code.png)
+
+点击**Validate Code**之后就可以看到总价优惠了6.25%：
+
+![搬瓦工优惠码使用](https://github.com/flyzy2005/oss/blob/master/imgs/bwg-ss-ssr-server/bandwagonhost-checkout.png)
+
+点击**Checkout**，进入付款页面。注册搬瓦工新用户账户，需要填写一些购买信息，如下图所示，选择支付方式为支付宝，点击**Complete Order**即可跳转到支付页面：
+
+![搬瓦工新用户信息](https://github.com/flyzy2005/oss/blob/master/imgs/bwg-ss-ssr-server/bandwagonhost-buy.png)
+
+之后使用支付宝扫描二维码就可以完成支付，付款完毕后也就完成了搬瓦工服务器购买的整个流程。
 
 
 ## 远程连接搬瓦工VPS
-买好自己的套餐后，就需要远程连接到自己的VPS了，详细可以参考：[Windows/Mac/Linux如何远程连接搬瓦工](https://www.bwgyhw.com/bandwagonhost-ssh-login/)。
+买好自己的套餐后，就需要远程连接到自己的VPS了，详细可以参考：[Windows/Mac/Linux如何远程连接搬瓦工](https://www.bwgyhw.cn/bandwagonhost-ssh-login/)。
 
 
 
@@ -159,9 +170,9 @@ net.ipv4.tcp_available_congestion_control = bbr cubic reno
 
 ## 客户端搭建shadowsocks/shadowsockR代理实现科学上网
 ### 客户端搭建ss代理
-各种客户端版本下载地址：[各版本shadowsocks客户端下载地址](https://www.flyzy2005.win/fan-qiang/shadowsocks/ss-clients-download/)
+各种客户端版本下载地址：[各版本shadowsocks客户端下载地址](https://www.flyzy2005.com/fan-qiang/shadowsocks/ss-clients-download/)
 
-以Windows为例（[shadowsocks电脑版（windows）客户端配置教程](https://www.flyzy2005.win/fan-qiang/shadowsocks/shadowsocks-pc-windows-config/)）：
+以Windows为例（[shadowsocks电脑版（windows）客户端配置教程](https://www.flyzy2005.com/fan-qiang/shadowsocks/shadowsocks-pc-windows-config/)）：
 
 ![shadowsocks客户端配置](https://github.com/flyzy2005/oss/blob/master/imgs/ss-ssr-one-command/shadowsocks-pc-windows.png)
 
@@ -172,7 +183,7 @@ net.ipv4.tcp_available_congestion_control = bbr cubic reno
 OK！一键脚本搭建shadowsocks完毕！科学上网吧，兄弟！Google
 
 ### 客户端搭建ssr代理
-各种客户端版本下载地址：[各版本SS客户端&SSR客户端官方下载地址](https://www.flyzy2005.win/fan-qiang/shadowsocksr/ss-ssr-clients/)
+各种客户端版本下载地址：[各版本SS客户端&SSR客户端官方下载地址](https://www.flyzy2005.com/fan-qiang/shadowsocksr/ss-ssr-clients/)
 
 以Windows为例：
 
@@ -189,5 +200,5 @@ OK！一键脚本搭建shadowsocksR完毕！科学上网吧，兄弟！Google
 ## 一键搭建ss视频教程
 [油管地址](https://www.youtube.com/watch?v=ghnAVlLr1IE)
 
-[其他获取方法](https://www.flyzy2005.win/fan-qiang/shadowsocks/install-shadowsocks-in-one-command/#vultrss)
+[其他获取方法](https://www.flyzy2005.com/fan-qiang/shadowsocks/install-shadowsocks-in-one-command/#vultrss)
 
