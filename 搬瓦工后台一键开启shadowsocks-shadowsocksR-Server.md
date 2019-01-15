@@ -7,7 +7,7 @@
 
 ![搬瓦工购买](https://github.com/flyzy2005/oss/blob/master/imgs/bwg-ss-ssr-server/bandwagonhost-bus-vps.png)
 
-加入购物车后，记得使用6.25%的优惠码**BWH26FXH3HIQ**（如果失效请查看最新可用优惠码更新页面：[最新可用搬瓦工/BandwagonHost优惠码/优惠券/优惠活动](https://www.bwgyhw.com/bandwagonhost-lastest-promo/)），之后点击**Validate Code**：
+加入购物车后，记得使用6.25%的优惠码**BWH26FXH3HIQ**（如果失效请查看最新可用优惠码更新页面：[最新可用搬瓦工/BandwagonHost优惠码/优惠券/优惠活动](https://www.bwgyhw.cn/bandwagonhost-lastest-promo/)），之后点击**Validate Code**：
 
 ![搬瓦工使用优惠码](https://github.com/flyzy2005/oss/blob/master/imgs/bwg-ss-ssr-server/bandwagonhost-validate-code.png)
 
@@ -23,7 +23,7 @@
 
 
 ## 搬瓦工搭建shadowsocks server
-登陆到搬瓦工的KiwiVM控制面板后，搬瓦工默认已经将shadowsocks server隐藏起来了（如何登陆搬瓦工KiwiVM控制面板：[搬瓦工如何登陆到kiwivm控制面板](https://www.bwgyhw.com/bandwagonhost-kiwivm-control-panel-login/)），下面介绍下如何手动安装shadowsocks server功能。
+登陆到搬瓦工的KiwiVM控制面板后，搬瓦工默认已经将shadowsocks server隐藏起来了（如何登陆搬瓦工KiwiVM控制面板：[搬瓦工如何登陆到kiwivm控制面板](https://www.bwgyhw.cn/bandwagonhost-kiwivm-control-panel-login/)），下面介绍下如何手动安装shadowsocks server功能。
 
 先打开[搬瓦工官网](https://yhgo.wang/bwg)，登陆KiviVM控制面板后，打开[https://kiwivm.64clouds.com/main-exec.php?mode=extras_shadowsocks](https://kiwivm.64clouds.com/main-exec.php?mode=extras_shadowsocks)，打开以后就是安装ss的页面，点击页面中的**Install Shadowsocks Server**安装即可：
 
