@@ -27,7 +27,7 @@ VPS（Virtual private server，虚拟专用服务器），个人用来搭建一�
 ### 新用户注册
 优惠注册链接：[www.vultr.com](https://yhgo.wang/vultr)
 
-![](https://diycode.b0.upaiyun.com/photo/2018/28bfb75d6399049cece26737ff18c820.png)
+![Vultr新建账户](https://github.com/flyzy2005/oss/blob/master/imgs/vultr/vultr-create-account.png)
 
 填写邮箱、密码（至少10个字符，并且有**一个大写字母&一个小写字母&一个数字**），最后点击后面的Create Account即可。注册完会收到一封验证邮件，验证即可~
 
@@ -47,14 +47,14 @@ Vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 验证并登录后我们会跳转到充值界面，或者从**Billing**->**Make Patment**进入：
 
-![](https://diycode.b0.upaiyun.com/photo/2018/adfb76a0d5031bc24f87fa0145ce468b.png)
+![Vultr充值](https://github.com/flyzy2005/oss/blob/master/imgs/vultr/vultr-pay-with-alipay.png)
 
 支持支付宝，充值10刀，按小时扣费，只要保证账户有余额，你的服务器就会一直运行。
 
 ### 新机器创建
 选择右上角的蓝色+号按钮，进入**Deploy**页面，选择服务器配置：
 
-![](https://diycode.b0.upaiyun.com/photo/2018/aa5762e7f28a0ed913b877ce1e2fd8bb.png)
+![Vultr新建VPS](https://github.com/flyzy2005/oss/blob/master/imgs/vultr/vultr-deploy.png)
 
 目前2.5的还有**迈尔密**和**纽约**的没有售罄，对于ping值和速度要求不是特别高的可以选择这里的（毕竟美国东海岸城市，离国内有点远）~
 
@@ -62,14 +62,14 @@ Vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 之后在**Additional Features**中勾选**Enable IPv6**:
 
-![](https://diycode.b0.upaiyun.com/photo/2018/bae5c82fd155b77abfc2e6ed756c4dd6.png)
+![Vultr IPv6](https://github.com/flyzy2005/oss/blob/master/imgs/vultr/vultr-ipv6.png)
 
 其他都直接默认即可~最后点击右下角的**Deploy Now**开始新建~
 
 ### 获取VPS登录信息
 选择Deploy后，过个几分钟，就可以看到自己的服务器信息了，具体位置在**Servers**->**Instances**，点击选择你新建的实例：
 
-![](https://diycode.b0.upaiyun.com/photo/2018/3082d9d1c3f126fc513cc84dad9a6ac6.png)
+![Vultr VPS信息](https://github.com/flyzy2005/oss/blob/master/imgs/vultr/vultr-server-information.png)
 
 其中，红框选中的部分从上到下依次是IP，用户名和密码~
 
@@ -77,34 +77,33 @@ Vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 ### Windows连接VPS
 1.下载Xsehll
 
-直接在[百度软件中心](http://rj.baidu.com/soft/detail/15201.html?ald)下载，下载后正常安装即可~
+直接在[软件下载中心](https://files.flyzy2005.cn/?dir=%E5%AE%A2%E6%88%B7%E7%AB%AF)下载，下载后正常安装即可~
 
 2.连接linux
 
 选择**文件**->**新建**：
 
-![](https://diycode.b0.upaiyun.com/photo/2018/356b5e9e3eb74ac16f8543bb5577411a.png)
+![Xshell新建](https://github.com/flyzy2005/oss/blob/master/imgs/ssh/xshell-new-connect.png)
 
 在主机位置输入你的VPS IP：
 
-![](https://diycode.b0.upaiyun.com/photo/2018/eb9a8ad2348510a5c53281598a54ff54.png)
+![Xshell IP](https://github.com/flyzy2005/oss/blob/master/imgs/ssh/xshell-vps-ip.png)
 
 确定后会让你输入你的Linux用户名：
 
-![](https://diycode.b0.upaiyun.com/photo/2018/255e3b99abd51def23a88b022e31a77f.png)
+![Xsehll用户名](https://github.com/flyzy2005/oss/blob/master/imgs/ssh/xshell-username.png)
 
 之后是Linux用户密码：
 
-![](https://diycode.b0.upaiyun.com/photo/2018/b66c0b78040760dd508d8c1cf7ad89b5.png)
+![Xshell密码](https://github.com/flyzy2005/oss/blob/master/imgs/ssh/xshell-password.png)
 
-如果显示如下图所示就表示连接成功了（如果是Vultr，那么连接成功标志应该是root@vultr）：
+如果显示如下图所示就表示连接成功了：
 
-![](https://diycode.b0.upaiyun.com/photo/2018/513be6b592292220224caeec71d397e1.png)
-
+![Xshell成功](https://github.com/flyzy2005/oss/blob/master/imgs/ssh/xshell-ssh-vultr-success.png)
 ### Mac OS连接VPS
 直接打开Terminal终端，输入：ssh root@43.45.43.21，之后输入你的密码就可以登录了（输入密码的时候屏幕上不会有显示）
 
-![](https://diycode.b0.upaiyun.com/photo/2018/5f0dc7c34886571948d34dd5f3822d9d.png)
+![Mac Linux远程VPS](https://github.com/flyzy2005/oss/blob/master/imgs/ssh/linux-mac-ssh-vultr.png)
 
 ## 一键脚本搭建V2Ray
 简单粗暴，V2Ray官方提供了一个在Linux上自动化安装的脚本。脚本会判断之前有没有安装过V2Ray，如果有，则更新（不更新配置），如果没有，则安装。
@@ -115,7 +114,7 @@ Vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 `wget https://raw.githubusercontent.com/flyzy2005/ss-fly/master/v2ray.sh && chmod +x v2ray.sh && ./v2ray.sh`
 
-![一键脚本搭建V2Ray](https://www.flyzy2005.com/wp-content/uploads/2018/05/install-v2ray-bash.png)
+![一键搭建V2ray](https://github.com/flyzy2005/oss/blob/master/imgs/v2ray/install-v2ray-bash.png)
 
 如果提示`bash: wget: command not found`，则先安装wget：
 
@@ -137,9 +136,9 @@ Vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 注：本一键脚本只是在V2Ray官方一键脚本的基础上增加了CentOS防火墙的控制，省去再去设置防火墙的烦恼，也没有增加其他任何功能。
 
 ## 配置V2Ray服务器
-根据上节的介绍，V2Ray的配置文件在/etc/v2ray/config.json，先删除这个配置文件：rm /etc/v2ray/config.json，之后在[V2Ray配置在线生成器](https://www.flyzy2005.com/go/go.php?url=https://intmainreturn0.com/v2ray-config-gen/)生成对应的服务器配置，选择好对应的配置后（取消勾选是否是动态端口和是否是mKCP协议），其中用户uuid是用来识别用户的，服务器端和客户端要一致，直接点击服务器配置下方的复制配置。
+根据上节的介绍，V2Ray的配置文件在/etc/v2ray/config.json，先删除这个配置文件：rm /etc/v2ray/config.json，之后在[V2Ray配置在线生成器](https://intmainreturn0.com/v2ray-config-gen/)生成对应的服务器配置，选择好对应的配置后（取消勾选是否是动态端口和是否是mKCP协议），其中用户uuid是用来识别用户的，服务器端和客户端要一致，直接点击服务器配置下方的复制配置。
 
-![V2Ray服务器配置](https://www.flyzy2005.com/wp-content/uploads/2018/05/v2ray-server-config.png)
+![v2RAY服务器端配置](https://github.com/flyzy2005/oss/blob/master/imgs/v2ray/v2ray-server-config.png)
 
 之后新建一个配置文件：`vi /etc/v2ray/config.json`，把生成的配置拷贝进去即可。
 
@@ -147,28 +146,28 @@ Vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 查看V2Ray的状态，`service v2ray status`：
 
-![V2Ray状态](https://www.flyzy2005.com/wp-content/uploads/2018/05/v2ray-server-status.png)
+![V2ray服务器状态](https://github.com/flyzy2005/oss/blob/master/imgs/v2ray/v2ray-server-status.png)
 
 可以看到V2Ray已经在运行了。
 
 ## 配置V2Ray客户端
-这里按照64位的Windows为例，去[V2Ray的GitHub](https://www.flyzy2005.com/go/go.php?url=https://github.com/v2ray/v2ray-core/releases)下载v2ray-windows-64.zip（如果github的速度比较慢，可以去https://v2ray.com/download 进行下载），下载好后，解压出来后的目录如下：
+这里按照64位的Windows为例，去[V2Ray的GitHub](https://github.com/v2ray/v2ray-core/releases)下载v2ray-windows-64.zip（如果github的速度比较慢，可以去https://v2ray.com/download 进行下载），下载好后，解压出来后的目录如下：
 
-![V2Ray客户端配置](https://www.flyzy2005.com/wp-content/uploads/2018/05/v2ray-windows-client.png)
+![V2ray客户端](https://github.com/flyzy2005/oss/blob/master/imgs/v2ray/v2ray-windows-client.png)
 
 其中，config.json是配置文件，v2ray.exe是有界面的运行客户端，wv2ray.exe是无界面的运行客户端（目前关闭这个客户端我发现只能在cmd里找到这个进程，然后杀死）。
 
-用文本编辑器打开配置文件config.json（Sublime或者Nodepad++等等），继续去[V2Ray配置在线生成器](https://www.flyzy2005.com/go/go.php?url=https://intmainreturn0.com/v2ray-config-gen/)生成对应的客户端配置，填入你的服务器地址，其他信息也要与服务器端一致，选择相应的你的V2Ray的配置后，直接复制配置至你的本地config.json中：
+用文本编辑器打开配置文件config.json（Sublime或者Nodepad++等等），继续去[V2Ray配置在线生成器](https://intmainreturn0.com/v2ray-config-gen/)生成对应的客户端配置，填入你的服务器地址，其他信息也要与服务器端一致，选择相应的你的V2Ray的配置后，直接复制配置至你的本地config.json中：
 
-![V2Ray客户端配置](https://www.flyzy2005.com/wp-content/uploads/2018/05/v2ray-windows-config.png)
+![V2ray客户端配置](https://github.com/flyzy2005/oss/blob/master/imgs/v2ray/v2ray-server-config.png)
 
 保存配置文件后，直接双击打开v2ray.exe即可：
 
-![V2Ray启动](https://www.flyzy2005.com/wp-content/uploads/2018/05/v2ray-windows-start.png)
+![V2ray启动](https://github.com/flyzy2005/oss/blob/master/imgs/v2ray/v2ray-windows-start.png)
 
 但是现在还是不能科学上网的，因为V2Ray将选择权交给用户，它不会像ss那样直接设置系统代理，而是需要你自己在浏览器或者应用里设置。我这里以火狐为例，在浏览器输入about:preferences进入设置页面（或者你手动进入选项），之后在常规中拉到最下方的网络代理，设置连接设置（不同的版本可能设置的位置不一样）：
 
-![火狐代理设置](https://www.flyzy2005.com/wp-content/uploads/2018/05/v2ray-firefox-set.png)
+![火狐配置](https://github.com/flyzy2005/oss/blob/master/imgs/v2ray/v2ray-firefox-set.png)
 
 这里的端口需要跟你上面的配置一致，保存后打开油管就可以发现能用了~在V2Ray的控制台也会打印出你的连接信息。
 
