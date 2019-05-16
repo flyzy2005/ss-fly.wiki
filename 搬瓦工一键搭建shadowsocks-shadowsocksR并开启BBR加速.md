@@ -42,7 +42,7 @@
 1.下载一键搭建ss脚本文件
 
 ```
-git clone https://github.com/flyzy2005/ss-fly
+git clone -b master https://github.com/flyzy2005/ss-fly
 ```
 
 ![下载搬瓦工一键搭建shadowsocks脚本](https://github.com/flyzy2005/oss/blob/master/imgs/ss-ssr-one-command/shadowsocks-ss-fly-clone.png)
