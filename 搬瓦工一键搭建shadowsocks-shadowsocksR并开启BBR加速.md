@@ -90,7 +90,7 @@ ss-fly/ss-fly.sh -uninstall
 
 1.下载一键搭建ssr脚本
 
-```git clone https://github.com/flyzy2005/ss-fly```，此步骤与一键搭建ss部分一致。
+```git clone -b master https://github.com/flyzy2005/ss-fly```，此步骤与一键搭建ss部分一致。
 
 2.运行搭建ssr脚本代码
 
