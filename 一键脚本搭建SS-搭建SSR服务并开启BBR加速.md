@@ -131,7 +131,7 @@ ss-fly/ss-fly.sh -i flyzy2005.com 1024
 
 1.下载一键搭建ssr脚本（只需要执行一次，卸载ssr后也不需要重新执行）
 
-`git clone https://github.com/flyzy2005/ss-fly`
+`git clone -b master https://github.com/flyzy2005/ss-fly`
 
 2.运行搭建ssr脚本代码
 
