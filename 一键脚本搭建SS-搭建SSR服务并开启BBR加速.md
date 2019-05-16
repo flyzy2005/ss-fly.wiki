@@ -93,7 +93,7 @@ Vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 ### 一键搭建shadowsocks
 1.下载一键搭建ss脚本文件（直接复制这段代码运行即可）
 ```
-git clone https://github.com/flyzy2005/ss-fly
+git clone -b master https://github.com/flyzy2005/ss-fly
 ```
 ![](https://github.com/flyzy2005/oss/blob/master/imgs/ss-ssr-one-command/shadowsocks-ss-fly-clone.png)
 
