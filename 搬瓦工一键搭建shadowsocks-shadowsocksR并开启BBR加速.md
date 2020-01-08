@@ -5,11 +5,11 @@
 ## 搬瓦工VPS购买
 如果你已经购买了搬瓦工vps，那么直接跳到下一步，如果还没有，则先购买搬瓦工。
 
-下图便是VPS购买页面（本文以性价比比较高的29.99美元/年的CN2方案为例，直达链接：[搬瓦工年付29.99美金CN2方案](https://yhgo.wang/bwg/56)），其中付款方式选择年付比较实惠，之后点击底部的**Add to Cart**加入购物车：
+下图便是VPS购买页面（本文以性价比比较高的49.99美元/年的CN2方案为例，更多搬瓦工方案可以参考 [搬瓦工新手教程](https://www.bwgyhw.cn/bandwagonhost-introduction-2019/)。直达链接：[搬瓦工年付49.99美金CN2方案](https://yhgo.wang/bwg/57)），其中付款方式选择年付比较实惠，之后点击底部的**Add to Cart**加入购物车：
 
 ![搬瓦工购买](https://github.com/flyzy2005/oss/blob/master/imgs/bwg-ss-ssr-server/bandwagonhost-bus-vps.png)
 
-加入购物车后，记得使用6.25%的优惠码**BWH26FXH3HIQ**（如果失效请查看最新可用优惠码更新页面：[最新可用搬瓦工/BandwagonHost优惠码/优惠券/优惠活动](https://www.bwgyhw.cn/bandwagonhost-lastest-promo/)），之后点击**Validate Code**：
+加入购物车后，记得使用6.25%的优惠码**BWH26FXH3HIQ**（如果失效请查看最新可用优惠码更新页面：[最新可用搬瓦工/BandwagonHost优惠码整理](https://www.bwgyhw.cn/bandwagonhost-lastest-promo/)），之后点击**Validate Code**：
 
 ![搬瓦工使用优惠码](https://github.com/flyzy2005/oss/blob/master/imgs/bwg-ss-ssr-server/bandwagonhost-validate-code.png)
 
