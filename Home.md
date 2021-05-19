@@ -1,3 +1,6 @@
+## 推荐阅读
+推荐使用搬瓦工官方上网服务，自用两年多，还是非常不错的：[Just My Socks](https://justmysocks11.com/)
+
 ## **本脚本试用环境**
 试用系统：CentOS 6+（不能用CentOS 8）；Debian 7+；Ubuntu 12+
 
