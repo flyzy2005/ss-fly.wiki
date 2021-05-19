@@ -1,5 +1,7 @@
 搬瓦工的KiwiVM控制面板自带shadowsocks server/shadowsocksR server，可以不需要写代码自动搭建shadowsocks/shadowsocksR，但是目前搬瓦工已经在控制面板将shadowsocks server/shadowsocksR server隐藏起来了，本文介绍下如何打开这个功能，利用搬瓦工一键搭建ss服务器/ssr服务器。
 
+推荐使用搬瓦工官方上网服务，自用两年多，还是非常不错的：[Just My Socks](https://justmysocks11.com/)
+
 ## 搬瓦工vps购买
 如果你已经购买了搬瓦工vps，那么直接跳到下一步，如果还没有，则先购买搬瓦工。
 
@@ -76,3 +78,5 @@
 
 ![搬瓦工卸载ssr](https://github.com/flyzy2005/oss/blob/master/imgs/bwg-ss-ssr-server/bandwagonhost-ssr-uninstall.png)
 
+## 推荐阅读
+推荐使用搬瓦工官方上网服务，自用两年多，还是非常不错的：[Just My Socks](https://justmysocks11.com/)
