@@ -2,6 +2,8 @@
 
 录了个**视频教程**，不想看文字的可以看视频，或者结合起来一起看：[搭建ss视频教程](https://www.flyzy2005.com/fan-qiang/shadowsocks/install-shadowsocks-in-one-command/#vultrss)。（需科学上网，访问方式参考：[flyzy小站最新镜像网站地址与访问方式](https://flyzyblog.com/way-to-flyzy2005/)）
 
+推荐使用搬瓦工官方上网服务，自用两年多，还是非常不错的：[Just My Socks](https://justmysocks11.com/)
+
 ## 购买VPS
 VPS（Virtual private server，虚拟专用服务器），个人用来搭建一些博客，跑跑脚本足够了。今天的教程就用VPS来搭建属于自己的shaodowsocks，一个人独占一条线路。
 
@@ -232,3 +234,6 @@ shadowsocks苹果客户端经常会被App Store下架，可以在App Store搜索
 
 ## 总结
 如上就是手把手教你搭建shadowsocks的全部内容。在国内，VPN是不允许的了，所以还不如自己搭建ss，可以独享一个线路。
+
+## 推荐阅读
+推荐使用搬瓦工官方上网服务，自用两年多，还是非常不错的：[Just My Socks](https://justmysocks11.com/)
