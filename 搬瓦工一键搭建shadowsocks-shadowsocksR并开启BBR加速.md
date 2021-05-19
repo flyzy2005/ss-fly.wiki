@@ -2,6 +2,8 @@
 
 文章底部有**一键搭建ss/ssr视频教程地址**。
 
+推荐使用搬瓦工官方上网服务，自用两年多，还是非常不错的：[Just My Socks](https://justmysocks11.com/)
+
 ## 搬瓦工VPS购买
 如果你已经购买了搬瓦工vps，那么直接跳到下一步，如果还没有，则先购买搬瓦工。
 
@@ -202,3 +204,5 @@ OK！一键脚本搭建shadowsocksR完毕！科学上网吧，兄弟！Google
 
 [其他获取方法](https://www.flyzy2005.com/fan-qiang/shadowsocks/install-shadowsocks-in-one-command/#vultrss)
 
+## 推荐阅读
+推荐使用搬瓦工官方上网服务，自用两年多，还是非常不错的：[Just My Socks](https://justmysocks11.com/)
