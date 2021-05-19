@@ -1,5 +1,7 @@
 V2Ray这一年来不断完善，增加的功能、支持的协议越来越多，也已经支持了Windows、Mac、Android、iOS、Linux等所有主流操作系统，可以说V2Ray是一个非常优秀的开源网络代理工具。目前V2Ray已经更名为Project V，V2Ray则演变为Project V的内核。本教程介绍V2Ray的一些基本概念，如何用一键脚本搭建V2Ray，如何配置V2Ray服务器端和V2Ray客户端，以及V2Ray的优化。
 
+推荐使用搬瓦工官方上网服务，自用两年多，还是非常不错的：[Just My Socks](https://justmysocks11.com/)
+
 ## V2Ray简介
 ### 什么是V2Ray
 Project V 提供了单一的内核和多种界面操作方式。内核（V2Ray）用于实际的网络交互、路由等针对网络数据的处理，而外围的用户界面程序提供了方便直接的操作流程，简单来说，V2Ray就是一个代理软件，可以用来科学上网学习国外先进科学技术。
@@ -180,3 +182,6 @@ Vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 ## 总结
 V2Ray作为一个新兴的代理工具，喜欢折腾的同学可以试试，但是如果只是想安安静静的上网，还是[ss/ssr](https://www.flyzy2005.com/fan-qiang/shadowsocks/install-shadowsocks-in-one-command/)简单容易上手~
+
+## 推荐阅读
+推荐使用搬瓦工官方上网服务，自用两年多，还是非常不错的：[Just My Socks](https://justmysocks11.com/)
